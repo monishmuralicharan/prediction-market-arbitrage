@@ -1,0 +1,4962 @@
+{
+  "exported_at": "2026-02-03T02:23:10.447806",
+  "total_matches": 112,
+  "matches": [
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03ASPKGL-KGL",
+        "title": "Will Kacper Glazowski win the Adrian Spychala vs Kacper Glazowski Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T08:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xae7afa9730d5010a133d9f073fd75f5acc3615e45465acb8b6d7be155db3f004",
+        "question": "Will Spencer Brown win the NFL Protector of the Year?",
+        "yes_price": 0.003,
+        "no_price": 0.997,
+        "liquidity": 710.44296,
+        "volume": 2803.3245,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6095104895104895,
+      "spread": {
+        "yes": 0.847,
+        "no": 0.0030000000000000027
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03ASPKGL-ASP",
+        "title": "Will Adrian Spychala win the Adrian Spychala vs Kacper Glazowski Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T08:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0da6e54b118aa53141055501e510c68b50909ef63b161c96f6a74ba9af939858",
+        "question": "Will Jordan Mailata win the NFL Protector of the Year? ",
+        "yes_price": 0.0085,
+        "no_price": 0.9915,
+        "liquidity": 898.86942,
+        "volume": 2459.889999,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6123076923076923,
+      "spread": {
+        "yes": 0.8415,
+        "no": 0.008499999999999952
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03LORRSK-RSK",
+        "title": "Will Rafal Skotniczny win the Lukasz Oracz vs Rafal Skotniczny Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T08:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x9a57653d64d44bf591f13dcd3953b7be367e6167f5e8d0a2ee0a2e1e92307831",
+        "question": "Will Rachida Dati win the Paris mayor election?",
+        "yes_price": 0.315,
+        "no_price": 0.685,
+        "liquidity": 10988.9659,
+        "volume": 70088.605217,
+        "end_date": null
+      },
+      "similarity_score": 0.6095522388059702,
+      "spread": {
+        "yes": 0.5349999999999999,
+        "no": 0.31499999999999995
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03LORRSK-LOR",
+        "title": "Will Lukasz Oracz win the Lukasz Oracz vs Rafal Skotniczny Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T08:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x7b3d7865d3abd24d63e6cb7072030319e18a557f4fa22647f4bd29c62a6b1241",
+        "question": "Will the Dallas Stars win the Central Division?",
+        "yes_price": 0.006,
+        "no_price": 0.994,
+        "liquidity": 2939.90003,
+        "volume": 16788.034595,
+        "end_date": "2026-04-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6075824175824176,
+      "spread": {
+        "yes": 0.844,
+        "no": 0.006000000000000005
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03RIDKHE-RID",
+        "title": "Will Rafal Idaczyk win the Rafal Idaczyk vs Krzysztof Hetnar Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T08:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa1500fcd0317e7a2e06146f899eef289589defabe741c1e9115df9abb9b5753a",
+        "question": "Will Taylor Decker win the NFL Protector of the Year? ",
+        "yes_price": 0.003,
+        "no_price": 0.997,
+        "liquidity": 1126.57099,
+        "volume": 1782.2315,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6098550724637681,
+      "spread": {
+        "yes": 0.847,
+        "no": 0.0030000000000000027
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03RIDKHE-KHE",
+        "title": "Will Krzysztof Hetnar win the Rafal Idaczyk vs Krzysztof Hetnar Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T08:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x7b3d7865d3abd24d63e6cb7072030319e18a557f4fa22647f4bd29c62a6b1241",
+        "question": "Will the Dallas Stars win the Central Division?",
+        "yes_price": 0.006,
+        "no_price": 0.994,
+        "liquidity": 2939.90003,
+        "volume": 16788.034595,
+        "end_date": "2026-04-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6103174603174604,
+      "spread": {
+        "yes": 0.844,
+        "no": 0.006000000000000005
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03PRIBON-PRI",
+        "title": "Will Oleg Prihodko win the Prihodko vs Bondioli : Round Of 32 match?",
+        "yes_ask": 0.65,
+        "yes_bid": 0.55,
+        "no_ask": 0.45,
+        "no_bid": 0.35,
+        "volume": 0,
+        "liquidity": 2257.09,
+        "close_time": "2026-02-17T19:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 500],
+            [15, 1],
+            [35, 210]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 500],
+            ["0.1500", 1],
+            ["0.3500", 210]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [55, 210]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.5500", 210]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6296321070234114,
+      "spread": {
+        "yes": 0.05999999999999994,
+        "no": 0.16000000000000003
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03PRIBON-BON",
+        "title": "Will Federico Bondioli win the Prihodko vs Bondioli : Round Of 32 match?",
+        "yes_ask": 0.45,
+        "yes_bid": 0.34,
+        "no_ask": 0.66,
+        "no_bid": 0.55,
+        "volume": 0,
+        "liquidity": 2259.19,
+        "close_time": "2026-02-17T19:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 500],
+            [15, 1],
+            [55, 210]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 500],
+            ["0.1500", 1],
+            ["0.5500", 210]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [34, 210]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.3400", 210]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x47c160ef68d32681a7b157f8769d56a39757b8855d007a0b3e76c74eed11bae9",
+        "question": "Will the Democratic Party win the TX-32 House seat?",
+        "yes_price": 0.26,
+        "no_price": 0.74,
+        "liquidity": 958.9514,
+        "volume": 0.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6369101486748545,
+      "spread": {
+        "yes": 0.19,
+        "no": 0.07999999999999996
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXWTAMATCH-26FEB04BEJOST-OST",
+        "title": "Will Jelena Ostapenko win the Bejlek vs Ostapenko : Round Of 16 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.08,
+        "no_ask": 0.92,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 4828.09,
+        "close_time": "2026-02-18T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 1076],
+            [2, 500],
+            [4, 300],
+            [5, 300],
+            [6, 300],
+            [7, 200],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 1076],
+            ["0.0200", 500],
+            ["0.0400", 300],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0700", 200],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 1000],
+            [2, 500],
+            [5, 300],
+            [6, 300],
+            [8, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1000],
+            ["0.0200", 500],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0800", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x5d455f6ea94715e6496e08ad91539b4bbebe43dd3892ec60a2e22762dd590d09",
+        "question": "Will Juventus advance to the round of 16?",
+        "yes_price": 0.67,
+        "no_price": 0.33,
+        "liquidity": 1773.6774,
+        "volume": 22453.548141,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6609345794392523,
+      "spread": {
+        "yes": 0.17999999999999994,
+        "no": 0.5900000000000001
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXWTAMATCH-26FEB04BEJOST-BEJ",
+        "title": "Will Sara Bejlek win the Bejlek vs Ostapenko : Round Of 16 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.08,
+        "no_ask": 0.92,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 4828.09,
+        "close_time": "2026-02-18T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 1076],
+            [2, 500],
+            [4, 300],
+            [5, 300],
+            [6, 300],
+            [7, 200],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 1076],
+            ["0.0200", 500],
+            ["0.0400", 300],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0700", 200],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 1000],
+            [2, 500],
+            [5, 300],
+            [6, 300],
+            [8, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1000],
+            ["0.0200", 500],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0800", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x5bbb10106986873576218b5a3a984669193232a734c7a8b303c8da8419960eab",
+        "question": "Will Qaraba\u011f advance to the round of 16?",
+        "yes_price": 0.115,
+        "no_price": 0.885,
+        "liquidity": 2757.0816,
+        "volume": 166.944621,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6669306930693069,
+      "spread": {
+        "yes": 0.735,
+        "no": 0.03500000000000003
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXWTAMATCH-26FEB04YASALE-YAS",
+        "title": "Will Dayana Yastremska win the Yastremska vs Alexandrova : Round Of 16 match?",
+        "yes_ask": 0.37,
+        "yes_bid": 0.34,
+        "no_ask": 0.66,
+        "no_bid": 0.63,
+        "volume": 0,
+        "liquidity": 10217.06,
+        "close_time": "2026-02-18T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 1076],
+            [2, 500],
+            [4, 300],
+            [5, 300],
+            [6, 300],
+            [7, 200],
+            [9, 100],
+            [12, 100],
+            [14, 100],
+            [15, 1],
+            [17, 100],
+            [56, 80],
+            [57, 140],
+            [58, 200],
+            [60, 42],
+            [61, 2996],
+            [62, 1355],
+            [63, 324]
+          ],
+          "no_dollars": [
+            ["0.0100", 1076],
+            ["0.0200", 500],
+            ["0.0400", 300],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0700", 200],
+            ["0.0900", 100],
+            ["0.1200", 100],
+            ["0.1400", 100],
+            ["0.1500", 1],
+            ["0.1700", 100],
+            ["0.5600", 80],
+            ["0.5700", 140],
+            ["0.5800", 200],
+            ["0.6000", 42],
+            ["0.6100", 2996],
+            ["0.6200", 1355],
+            ["0.6300", 324]
+          ],
+          "yes": [
+            [1, 1000],
+            [2, 500],
+            [5, 300],
+            [6, 300],
+            [8, 200],
+            [12, 100],
+            [15, 100],
+            [29, 80],
+            [30, 140],
+            [31, 245],
+            [32, 79],
+            [33, 1334],
+            [34, 2420]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1000],
+            ["0.0200", 500],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0800", 200],
+            ["0.1200", 100],
+            ["0.1500", 100],
+            ["0.2900", 80],
+            ["0.3000", 140],
+            ["0.3100", 245],
+            ["0.3200", 79],
+            ["0.3300", 1334],
+            ["0.3400", 2420]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xabdec1621a6d76fb24f3f7214d922493ab8c87fda1570165cbbbdb8abe717930",
+        "question": "Will Atalanta advance to the round of 16?",
+        "yes_price": 0.565,
+        "no_price": 0.435,
+        "liquidity": 1099.4513,
+        "volume": 10895.087191,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6582456140350876,
+      "spread": {
+        "yes": 0.19499999999999995,
+        "no": 0.22500000000000003
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXWTAMATCH-26FEB04YASALE-ALE",
+        "title": "Will Ekaterina Alexandrova win the Yastremska vs Alexandrova : Round Of 16 match?",
+        "yes_ask": 0.66,
+        "yes_bid": 0.63,
+        "no_ask": 0.37,
+        "no_bid": 0.34,
+        "volume": 0,
+        "liquidity": 9435.6,
+        "close_time": "2026-02-18T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 1076],
+            [2, 500],
+            [4, 300],
+            [5, 300],
+            [6, 300],
+            [7, 200],
+            [9, 100],
+            [12, 100],
+            [14, 100],
+            [15, 1],
+            [17, 100],
+            [29, 80],
+            [30, 140],
+            [31, 245],
+            [32, 1208],
+            [33, 1214],
+            [34, 1176]
+          ],
+          "no_dollars": [
+            ["0.0100", 1076],
+            ["0.0200", 500],
+            ["0.0400", 300],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0700", 200],
+            ["0.0900", 100],
+            ["0.1200", 100],
+            ["0.1400", 100],
+            ["0.1500", 1],
+            ["0.1700", 100],
+            ["0.2900", 80],
+            ["0.3000", 140],
+            ["0.3100", 245],
+            ["0.3200", 1208],
+            ["0.3300", 1214],
+            ["0.3400", 1176]
+          ],
+          "yes": [
+            [1, 1000],
+            [2, 500],
+            [5, 300],
+            [6, 300],
+            [8, 200],
+            [12, 100],
+            [15, 100],
+            [61, 1176],
+            [62, 1429],
+            [63, 946]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1000],
+            ["0.0200", 500],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0800", 200],
+            ["0.1200", 100],
+            ["0.1500", 100],
+            ["0.6100", 1176],
+            ["0.6200", 1429],
+            ["0.6300", 946]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xabdec1621a6d76fb24f3f7214d922493ab8c87fda1570165cbbbdb8abe717930",
+        "question": "Will Atalanta advance to the round of 16?",
+        "yes_price": 0.565,
+        "no_price": 0.435,
+        "liquidity": 1099.4513,
+        "volume": 10895.087191,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6616949152542373,
+      "spread": {
+        "yes": 0.09500000000000008,
+        "no": 0.065
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXWTAMATCH-26FEB04SASEAL-SAS",
+        "title": "Will Aliaksandra Sasnovich win the Sasnovich vs Eala : Round Of 16 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.08,
+        "no_ask": 0.92,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 4828.09,
+        "close_time": "2026-02-18T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 1076],
+            [2, 500],
+            [4, 300],
+            [5, 300],
+            [6, 300],
+            [7, 200],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 1076],
+            ["0.0200", 500],
+            ["0.0400", 300],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0700", 200],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 1000],
+            [2, 500],
+            [5, 300],
+            [6, 300],
+            [8, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1000],
+            ["0.0200", 500],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0800", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x4e2a2accc2734d7e3eabeafebe9be2c85d733b1dd2666bc5bcd99142fe69bb8f",
+        "question": "Will Galatasaray advance to the round of 16?",
+        "yes_price": 0.345,
+        "no_price": 0.655,
+        "liquidity": 1929.9824,
+        "volume": 21590.475089,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6732743362831859,
+      "spread": {
+        "yes": 0.505,
+        "no": 0.265
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXWTAMATCH-26FEB04SASEAL-EAL",
+        "title": "Will Alexandra Eala win the Sasnovich vs Eala : Round Of 16 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.08,
+        "no_ask": 0.92,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 4828.09,
+        "close_time": "2026-02-18T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 1076],
+            [2, 500],
+            [4, 300],
+            [5, 300],
+            [6, 300],
+            [7, 200],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 1076],
+            ["0.0200", 500],
+            ["0.0400", 300],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0700", 200],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 1000],
+            [2, 500],
+            [5, 300],
+            [6, 300],
+            [8, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1000],
+            ["0.0200", 500],
+            ["0.0500", 300],
+            ["0.0600", 300],
+            ["0.0800", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xabdec1621a6d76fb24f3f7214d922493ab8c87fda1570165cbbbdb8abe717930",
+        "question": "Will Atalanta advance to the round of 16?",
+        "yes_price": 0.565,
+        "no_price": 0.435,
+        "liquidity": 1099.4513,
+        "volume": 10895.087191,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6648543689320388,
+      "spread": {
+        "yes": 0.28500000000000003,
+        "no": 0.48500000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3D-26FEB03UTAIND-INDBMATHURIN00",
+        "title": "Bennedict Mathurin: Triple Double",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 471.24,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276]
+          ],
+          "no_dollars": [
+            ["0.0100", 276]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd7bcc8892de53920e83b7935847a6d8b1472cea90c72cb00c9c8e139e7e555ac",
+        "question": "Will Victor Wembanyama record a quadruple double this season?",
+        "yes_price": 0.055,
+        "no_price": 0.945,
+        "liquidity": 2255.453,
+        "volume": 9319.685321,
+        "end_date": "2026-04-12T00:00:00+00:00"
+      },
+      "similarity_score": 0.6082608695652174,
+      "spread": {
+        "yes": 0.9349999999999999,
+        "no": 0.04500000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03UTAIND-UTALMARKKANEN23",
+        "title": "Lauri Markkanen: Double Double",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 471.24,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276]
+          ],
+          "no_dollars": [
+            ["0.0100", 276]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xfea42f22f1e1c73d3ace56c1dd47ceb758030c65035c1426cc5635eadf4ee7bf",
+        "question": "Will Lauri Markkanen be traded this season?",
+        "yes_price": 0.14,
+        "no_price": 0.86,
+        "liquidity": 1307.7927,
+        "volume": 90704.909127,
+        "end_date": "2026-02-05T00:00:00+00:00"
+      },
+      "similarity_score": 0.7183098591549295,
+      "spread": {
+        "yes": 0.85,
+        "no": 0.13
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03UTAIND-INDPSIAKAM43",
+        "title": "Pascal Siakam: Double Double",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 471.24,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276]
+          ],
+          "no_dollars": [
+            ["0.0100", 276]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd7bcc8892de53920e83b7935847a6d8b1472cea90c72cb00c9c8e139e7e555ac",
+        "question": "Will Victor Wembanyama record a quadruple double this season?",
+        "yes_price": 0.055,
+        "no_price": 0.945,
+        "liquidity": 2255.453,
+        "volume": 9319.685321,
+        "end_date": "2026-04-12T00:00:00+00:00"
+      },
+      "similarity_score": 0.6160919540229886,
+      "spread": {
+        "yes": 0.9349999999999999,
+        "no": 0.04500000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03UTAIND-INDBMATHURIN00",
+        "title": "Bennedict Mathurin: Double Double",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 471.24,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276]
+          ],
+          "no_dollars": [
+            ["0.0100", 276]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd7bcc8892de53920e83b7935847a6d8b1472cea90c72cb00c9c8e139e7e555ac",
+        "question": "Will Victor Wembanyama record a quadruple double this season?",
+        "yes_price": 0.055,
+        "no_price": 0.945,
+        "liquidity": 2255.453,
+        "volume": 9319.685321,
+        "end_date": "2026-04-12T00:00:00+00:00"
+      },
+      "similarity_score": 0.6115942028985508,
+      "spread": {
+        "yes": 0.9349999999999999,
+        "no": 0.04500000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-UTALMARKKANEN23-4",
+        "title": "Lauri Markkanen: 4+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcba22c3de41fe129d4f5035fd95a47ab5b91c489b091740a9c3d6c51431520e5",
+        "question": "Will Vancouver Surge finish in the top 4 of the CDL Regular Season?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 5.8543,
+        "volume": 37.18946,
+        "end_date": "2026-06-28T00:00:00+00:00"
+      },
+      "similarity_score": 0.6028282828282828,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-UTALMARKKANEN23-2",
+        "title": "Lauri Markkanen: 2+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa2e547c9de2cbd20d05371890321b6c897e37aeeaafcf3e29ef1b6ff01a1c6d1",
+        "question": "Ultra Prime to win 2 games?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 1.3366,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6255,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-UTALMARKKANEN23-1",
+        "title": "Lauri Markkanen: 1+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcc687dd4dc47ccabe03fe2c403c6b8556cf49e40047a1ea44b24c3b7f26a0dce",
+        "question": "Ultra Prime to win 1 games?",
+        "yes_price": 0.505,
+        "no_price": 0.495,
+        "liquidity": 1.3367,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6255,
+      "spread": {
+        "yes": 0.485,
+        "no": 0.495
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-INDPSIAKAM43-2",
+        "title": "Pascal Siakam: 2+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6125,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-INDPSIAKAM43-1",
+        "title": "Pascal Siakam: 1+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcf0151110724b9ff28700f3a53c10c31c166fbed378f1f588cdd42f82955fd78",
+        "question": "LNG Esports to win 1 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.5416,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6125,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-INDBMATHURIN00-4",
+        "title": "Bennedict Mathurin: 4+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xc121c55325f37df2b2a1bf37ed41494a14d865be20d12590a680c8d890cc08cc",
+        "question": "Will Paris Gentle Mates finish in the top 4 of the CDL Regular Season?",
+        "yes_price": 0.605,
+        "no_price": 0.395,
+        "liquidity": 33.5993,
+        "volume": 0.0,
+        "end_date": "2026-06-28T00:00:00+00:00"
+      },
+      "similarity_score": 0.6041666666666667,
+      "spread": {
+        "yes": 0.385,
+        "no": 0.595
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-INDBMATHURIN00-2",
+        "title": "Bennedict Mathurin: 2+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6205188679245284,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03UTAIND-INDBMATHURIN00-1",
+        "title": "Bennedict Mathurin: 1+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcf0151110724b9ff28700f3a53c10c31c166fbed378f1f588cdd42f82955fd78",
+        "question": "LNG Esports to win 1 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.5416,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6205188679245284,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03UTAIND-UTALMARKKANEN23-6",
+        "title": "Lauri Markkanen: 6+ assists",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x652293940a98a7ec9b1d2b23fb9e8399728d1a461dce61523fa2fcce8d844e21",
+        "question": "GTA 6 launch postponed again?",
+        "yes_price": 0.42,
+        "no_price": 0.58,
+        "liquidity": 5512.4542,
+        "volume": 75107.240314,
+        "end_date": "2026-11-19T00:00:00+00:00"
+      },
+      "similarity_score": 0.6054245283018869,
+      "spread": {
+        "yes": 0.5700000000000001,
+        "no": 0.41000000000000003
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03UTAIND-UTALMARKKANEN23-2",
+        "title": "Lauri Markkanen: 2+ assists",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 201]
+          ],
+          "yes_dollars": [
+            ["0.0100", 201]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa2e547c9de2cbd20d05371890321b6c897e37aeeaafcf3e29ef1b6ff01a1c6d1",
+        "question": "Ultra Prime to win 2 games?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 1.3366,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6237745098039216,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03UTAIND-INDBMATHURIN00-2",
+        "title": "Bennedict Mathurin: 2+ assists",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 201]
+          ],
+          "yes_dollars": [
+            ["0.0100", 201]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6189814814814816,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03UTAIND-INDBMATHURIN00-10",
+        "title": "Bennedict Mathurin: 10+ assists",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x9d54f82ccce95184f18f3a46dcbab3ce637fbb92a604a15ff74cefdf0b1eb38e",
+        "question": "Will the Democratic Party win the MI-10 House seat?",
+        "yes_price": 0.515,
+        "no_price": 0.485,
+        "liquidity": 218.7944,
+        "volume": 0.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.600886075949367,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.505
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAREB-26FEB03UTAIND-UTALMARKKANEN23-10",
+        "title": "Lauri Markkanen: 10+ rebounds",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x1ba8c5b414501846fafc1639481a839d57bc3bbb62471400e86224e93c2281f5",
+        "question": "Will the Democratic Party win the PA-10 House seat?",
+        "yes_price": 0.54,
+        "no_price": 0.46,
+        "liquidity": 328.3162,
+        "volume": 1.063816,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6027272727272728,
+      "spread": {
+        "yes": 0.44999999999999996,
+        "no": 0.54
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAREB-26FEB03UTAIND-INDBMATHURIN00-2",
+        "title": "Bennedict Mathurin: 2+ rebounds",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6174999999999999,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAREB-26FEB03UTAIND-INDBMATHURIN00-10",
+        "title": "Bennedict Mathurin: 10+ rebounds",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x9d54f82ccce95184f18f3a46dcbab3ce637fbb92a604a15ff74cefdf0b1eb38e",
+        "question": "Will the Democratic Party win the MI-10 House seat?",
+        "yes_price": 0.515,
+        "no_price": 0.485,
+        "liquidity": 218.7944,
+        "volume": 0.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.605,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.515
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03UTAIND-UTALMARKKANEN23-35",
+        "title": "Lauri Markkanen: 35+ points",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x8d327131d3f3f8c6a517250e07cbc8914a9d7c378f0662e4984d25f326d13205",
+        "question": "Will the Democratic Party win the TX-35 House seat?",
+        "yes_price": 0.325,
+        "no_price": 0.675,
+        "liquidity": 571.6989,
+        "volume": 148.489125,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6046666666666667,
+      "spread": {
+        "yes": 0.665,
+        "no": 0.32499999999999996
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03UTAIND-UTALMARKKANEN23-30",
+        "title": "Lauri Markkanen: 30+ points",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x63bd6b51d2fd4ddb1a1b9e5a29fd949e52907b0d2dd58dfaa399ce1e9d2939b6",
+        "question": "Megaquake by June 30?",
+        "yes_price": 0.38,
+        "no_price": 0.62,
+        "liquidity": 4190.1021,
+        "volume": 4892.580887,
+        "end_date": "2026-06-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6211111111111112,
+      "spread": {
+        "yes": 0.61,
+        "no": 0.38
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03UTAIND-INDPSIAKAM43-30",
+        "title": "Pascal Siakam: 30+ points",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd823132bd9f4b569d000f199b87c075b550fd898485c7f48c76039b8e257c58e",
+        "question": "Will Russia enter Kramatorsk by June 30?",
+        "yes_price": 0.26,
+        "no_price": 0.74,
+        "liquidity": 52965.7947,
+        "volume": 75292.765943,
+        "end_date": "2026-06-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6084677419354838,
+      "spread": {
+        "yes": 0.73,
+        "no": 0.26
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03UTAIND-INDBMATHURIN00-15",
+        "title": "Bennedict Mathurin: 15+ points",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801",
+        "question": "Will the Democratic Party win the TX-15 House seat?",
+        "yes_price": 0.33,
+        "no_price": 0.67,
+        "liquidity": 582.9619,
+        "volume": 114.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6017948717948718,
+      "spread": {
+        "yes": 0.6599999999999999,
+        "no": 0.32999999999999996
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03UTAIND-INDBMATHURIN00-10",
+        "title": "Bennedict Mathurin: 10+ points",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x9d54f82ccce95184f18f3a46dcbab3ce637fbb92a604a15ff74cefdf0b1eb38e",
+        "question": "Will the Democratic Party win the MI-10 House seat?",
+        "yes_price": 0.515,
+        "no_price": 0.485,
+        "liquidity": 218.7944,
+        "volume": 0.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6017948717948718,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.515
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03IDAKRU-KRU",
+        "title": "Will Kamil Rudomina win the Igor Dabrowski vs Kamil Rudomina Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:55:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x2ffadc792cdab1b99661ae39ef434127d28aacde5f420f61fa44bc2e7c7dea47",
+        "question": "Will Cam Jurgens win the NFL Protector of the Year? ",
+        "yes_price": 0.1235,
+        "no_price": 0.8765,
+        "liquidity": 181.46289,
+        "volume": 1017.33,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.608235294117647,
+      "spread": {
+        "yes": 0.7264999999999999,
+        "no": 0.12350000000000005
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03IDAKRU-IDA",
+        "title": "Will Igor Dabrowski win the Igor Dabrowski vs Kamil Rudomina Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:55:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x06883b0652ae9e78f226de17fcee4c441f55fbd4d7439b605213ab5175efe516",
+        "question": "Will Dion Dawkins win the NFL Protector of the Year? ",
+        "yes_price": 0.003,
+        "no_price": 0.997,
+        "liquidity": 1319.9855,
+        "volume": 2871.393325,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6163503649635036,
+      "spread": {
+        "yes": 0.847,
+        "no": 0.0030000000000000027
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06WBIG-2-WB",
+        "title": "Will Weibo Gaming win map 2 in the Weibo Gaming vs. Invictus Gaming match?",
+        "yes_ask": 0.97,
+        "yes_bid": 0.03,
+        "no_ask": 0.97,
+        "no_bid": 0.03,
+        "volume": 0,
+        "liquidity": 938.48,
+        "close_time": "2026-02-20T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6116883116883116,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.46499999999999997
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06WBIG-2-IG",
+        "title": "Will Invictus Gaming win map 2 in the Weibo Gaming vs. Invictus Gaming match?",
+        "yes_ask": 0.97,
+        "yes_bid": 0.03,
+        "no_ask": 0.97,
+        "no_bid": 0.03,
+        "volume": 0,
+        "liquidity": 938.48,
+        "close_time": "2026-02-20T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6179117911791179,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.46499999999999997
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06WBIG-1-WB",
+        "title": "Will Weibo Gaming win map 1 in the Weibo Gaming vs. Invictus Gaming match?",
+        "yes_ask": 0.97,
+        "yes_bid": 0.03,
+        "no_ask": 0.97,
+        "no_bid": 0.03,
+        "volume": 0,
+        "liquidity": 938.48,
+        "close_time": "2026-02-20T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcf0151110724b9ff28700f3a53c10c31c166fbed378f1f588cdd42f82955fd78",
+        "question": "LNG Esports to win 1 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.5416,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6116883116883116,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.46499999999999997
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06WBIG-1-IG",
+        "title": "Will Invictus Gaming win map 1 in the Weibo Gaming vs. Invictus Gaming match?",
+        "yes_ask": 0.97,
+        "yes_bid": 0.03,
+        "no_ask": 0.97,
+        "no_bid": 0.03,
+        "volume": 0,
+        "liquidity": 938.48,
+        "close_time": "2026-02-20T07:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcf0151110724b9ff28700f3a53c10c31c166fbed378f1f588cdd42f82955fd78",
+        "question": "LNG Esports to win 1 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.5416,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6179117911791179,
+      "spread": {
+        "yes": 0.475,
+        "no": 0.46499999999999997
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03BMAMRU-MRU",
+        "title": "Will Maksymilian Rus win the Boguslaw Madej vs Maksymilian Rus Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:45:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xfa7a559ac626ee079bd1a58b78a9c32fc9c1d3129e72f7f28b7209b2368a54c1",
+        "question": "Will Mike Rogers win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.83,
+        "no_price": 0.17,
+        "liquidity": 2413.234,
+        "volume": 324.245051,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6154008438818566,
+      "spread": {
+        "yes": 0.020000000000000018,
+        "no": 0.83
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03BMAMRU-BMA",
+        "title": "Will Boguslaw Madej win the Boguslaw Madej vs Maksymilian Rus Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:45:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x51f870791b837d4222670ee4a17605ae23a88586a5ce2fa12809eba8db4e93fe",
+        "question": "Will Andrew Kamal win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.054,
+        "no_price": 0.946,
+        "liquidity": 1750.27065,
+        "volume": 87.5,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6154008438818566,
+      "spread": {
+        "yes": 0.7959999999999999,
+        "no": 0.05400000000000005
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03MADDJE-MAD",
+        "title": "Will Mariusz Adamus win the Mariusz Adamus vs Dawid Jendrysik Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:45:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xe835154859611ad7d0ddc48f6a0ce1f7b7349bbbc95253921a7d3fe7ae0db410",
+        "question": "Will Kent Benham win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.0515,
+        "no_price": 0.9485,
+        "liquidity": 2722.38993,
+        "volume": 222.5,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6109341825902335,
+      "spread": {
+        "yes": 0.7985,
+        "no": 0.05149999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03MADDJE-DJE",
+        "title": "Will Dawid Jendrysik win the Mariusz Adamus vs Dawid Jendrysik Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:45:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x51f870791b837d4222670ee4a17605ae23a88586a5ce2fa12809eba8db4e93fe",
+        "question": "Will Andrew Kamal win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.054,
+        "no_price": 0.946,
+        "liquidity": 1750.27065,
+        "volume": 87.5,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6147798742138364,
+      "spread": {
+        "yes": 0.7959999999999999,
+        "no": 0.05400000000000005
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03PDAKPE-PDA",
+        "title": "Will Petr David win the Petr David vs Kacper Petas Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:40:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xe59619ba3a363c42a9ff003286646afaef477e915e217a565205efdad2ced5ab",
+        "question": "Will David Belliard win the Paris mayor election?",
+        "yes_price": 0.0015,
+        "no_price": 0.9985,
+        "liquidity": 22881.53814,
+        "volume": 75107.801738,
+        "end_date": null
+      },
+      "similarity_score": 0.6364055299539171,
+      "spread": {
+        "yes": 0.8485,
+        "no": 0.0014999999999999458
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03PDAKPE-KPE",
+        "title": "Will Kacper Petas win the Petr David vs Kacper Petas Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:40:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xe59619ba3a363c42a9ff003286646afaef477e915e217a565205efdad2ced5ab",
+        "question": "Will David Belliard win the Paris mayor election?",
+        "yes_price": 0.0015,
+        "no_price": 0.9985,
+        "liquidity": 22881.53814,
+        "volume": 75107.801738,
+        "end_date": null
+      },
+      "similarity_score": 0.6285714285714286,
+      "spread": {
+        "yes": 0.8485,
+        "no": 0.0014999999999999458
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03KWIKWL-KWL",
+        "title": "Will Krzysztof Wloczko win the Karol Wisniewski vs Krzysztof Wloczko Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:35:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x19ad2d16b6fc580470ebe911c17c388f8edb346789c6586d2c00355592daa0fe",
+        "question": "Will Tristan Wirfs win the NFL Protector of the Year? ",
+        "yes_price": 0.228,
+        "no_price": 0.772,
+        "liquidity": 161.55316,
+        "volume": 1219.578203,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6049315068493151,
+      "spread": {
+        "yes": 0.622,
+        "no": 0.22799999999999998
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03KWIKWL-KWI",
+        "title": "Will Karol Wisniewski win the Karol Wisniewski vs Krzysztof Wloczko Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:35:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0fb742bcb06b325c6dcb52dce369fdfb53471fd45c31c8a9cd52733b7c3712a9",
+        "question": "Will Andrew Wylie win the NFL Protector of the Year? ",
+        "yes_price": 0.008,
+        "no_price": 0.992,
+        "liquidity": 217.01663,
+        "volume": 829.61336,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6088888888888888,
+      "spread": {
+        "yes": 0.842,
+        "no": 0.008000000000000007
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03SHIMAR-SHI",
+        "title": "Will Sho Shimabukuro win the Shimabukuro vs Martin : Round Of 32 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.04,
+        "no_ask": 0.96,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 2324.68,
+        "close_time": "2026-02-17T18:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 41],
+            [8, 229],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 41],
+            ["0.0800", 229],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6342894393741851,
+      "spread": {
+        "yes": 0.14,
+        "no": 0.6699999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03SHIMAR-MAR",
+        "title": "Will Dan Martin win the Shimabukuro vs Martin : Round Of 32 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.04,
+        "no_ask": 0.96,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 2324.68,
+        "close_time": "2026-02-17T18:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 41],
+            [8, 229],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 41],
+            ["0.0800", 229],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6417290673927842,
+      "spread": {
+        "yes": 0.14,
+        "no": 0.6699999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03AMUMMI-MMI",
+        "title": "Will Michal Minda win the Arkadiusz Mugowski vs Michal Minda Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xb6926e5dcb187472525275c378da4696bb10a9111f014e17e462a98b5394a60d",
+        "question": "Will Bianca Mugyenyi win the Canadian NDP Leadership election?",
+        "yes_price": 0.0015,
+        "no_price": 0.9985,
+        "liquidity": 4464.17964,
+        "volume": 3689.391016,
+        "end_date": "2026-03-29T00:00:00+00:00"
+      },
+      "similarity_score": 0.608545918367347,
+      "spread": {
+        "yes": 0.8485,
+        "no": 0.0014999999999999458
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03AMUMMI-AMU",
+        "title": "Will Arkadiusz Mugowski win the Arkadiusz Mugowski vs Michal Minda Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xb6926e5dcb187472525275c378da4696bb10a9111f014e17e462a98b5394a60d",
+        "question": "Will Bianca Mugyenyi win the Canadian NDP Leadership election?",
+        "yes_price": 0.0015,
+        "no_price": 0.9985,
+        "liquidity": 4464.17964,
+        "volume": 3689.391016,
+        "end_date": "2026-03-29T00:00:00+00:00"
+      },
+      "similarity_score": 0.6076388888888888,
+      "spread": {
+        "yes": 0.8485,
+        "no": 0.0014999999999999458
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03AWIDMI-DMI",
+        "title": "Will Dawid Michna win the Adrian Wiecek vs Dawid Michna Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:15:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xe59619ba3a363c42a9ff003286646afaef477e915e217a565205efdad2ced5ab",
+        "question": "Will David Belliard win the Paris mayor election?",
+        "yes_price": 0.0015,
+        "no_price": 0.9985,
+        "liquidity": 22881.53814,
+        "volume": 75107.801738,
+        "end_date": null
+      },
+      "similarity_score": 0.616124031007752,
+      "spread": {
+        "yes": 0.8485,
+        "no": 0.0014999999999999458
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03AWIDMI-AWI",
+        "title": "Will Adrian Wiecek win the Adrian Wiecek vs Dawid Michna Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:15:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0fb742bcb06b325c6dcb52dce369fdfb53471fd45c31c8a9cd52733b7c3712a9",
+        "question": "Will Andrew Wylie win the NFL Protector of the Year? ",
+        "yes_price": 0.008,
+        "no_price": 0.992,
+        "liquidity": 217.01663,
+        "volume": 829.61336,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6162406015037594,
+      "spread": {
+        "yes": 0.842,
+        "no": 0.008000000000000007
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03MSKASP-MSK",
+        "title": "Will Miroslav Sklensky win the Miroslav Sklensky vs Adrian Spychala Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x109932ecdd80d64f17e07e962940e5d386301ef0351aacc2faf2d379a7e3ac23",
+        "question": "Will Rodina win the most seats in the next Russian parliamentary election?",
+        "yes_price": 0.0055,
+        "no_price": 0.9945,
+        "liquidity": 13432.96596,
+        "volume": 1190.514822,
+        "end_date": "2026-09-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6140326009922041,
+      "spread": {
+        "yes": 0.8445,
+        "no": 0.005499999999999949
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03MSKASP-ASP",
+        "title": "Will Adrian Spychala win the Miroslav Sklensky vs Adrian Spychala Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:10:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x109932ecdd80d64f17e07e962940e5d386301ef0351aacc2faf2d379a7e3ac23",
+        "question": "Will Rodina win the most seats in the next Russian parliamentary election?",
+        "yes_price": 0.0055,
+        "no_price": 0.9945,
+        "liquidity": 13432.96596,
+        "volume": 1190.514822,
+        "end_date": "2026-09-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6176470588235294,
+      "spread": {
+        "yes": 0.8445,
+        "no": 0.005499999999999949
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03DKOIDA-IDA",
+        "title": "Will Igor Dabrowski win the Dawid Kotwica vs Igor Dabrowski Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:05:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x06883b0652ae9e78f226de17fcee4c441f55fbd4d7439b605213ab5175efe516",
+        "question": "Will Dion Dawkins win the NFL Protector of the Year? ",
+        "yes_price": 0.003,
+        "no_price": 0.997,
+        "liquidity": 1319.9855,
+        "volume": 2871.393325,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6288235294117648,
+      "spread": {
+        "yes": 0.847,
+        "no": 0.0030000000000000027
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03DKOIDA-DKO",
+        "title": "Will Dawid Kotwica win the Dawid Kotwica vs Igor Dabrowski Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:05:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xf4ed1aaf3dbe550285a19222d99ac931ac5eb908af444a21b882a281e5dcb706",
+        "question": "Will Will Campbell win the NFL Protector of the Year? ",
+        "yes_price": 0.0035,
+        "no_price": 0.9965,
+        "liquidity": 1157.10742,
+        "volume": 1845.565462,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6214285714285714,
+      "spread": {
+        "yes": 0.8465,
+        "no": 0.0034999999999999476
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03TSECAS-TSE",
+        "title": "Will Chun Hsin Tseng win the Tseng vs Casanova : Round Of 32 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.04,
+        "no_ask": 0.96,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 3122.4,
+        "close_time": "2026-02-17T18:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [2, 814],
+            [4, 551],
+            [5, 41],
+            [8, 229],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0200", 814],
+            ["0.0400", 551],
+            ["0.0500", 41],
+            ["0.0800", 229],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6305764411027568,
+      "spread": {
+        "yes": 0.14,
+        "no": 0.6699999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03TSECAS-CAS",
+        "title": "Will Hernan Casanova win the Tseng vs Casanova : Round Of 32 match?",
+        "yes_ask": 0.32,
+        "yes_bid": 0.04,
+        "no_ask": 0.96,
+        "no_bid": 0.68,
+        "volume": 0,
+        "liquidity": 6454.68,
+        "close_time": "2026-02-17T18:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 3041],
+            [8, 229],
+            [15, 1],
+            [68, 4000]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 3041],
+            ["0.0800", 229],
+            ["0.1500", 1],
+            ["0.6800", 4000]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6443994601889338,
+      "spread": {
+        "yes": 0.38999999999999996,
+        "no": 0.6699999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03ESTPEL-PEL",
+        "title": "Will Andrea Pellegrino win the Estevez vs Pellegrino : Round Of 32 match?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.04,
+        "no_ask": 0.96,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 3113.58,
+        "close_time": "2026-02-17T18:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [2, 805],
+            [4, 551],
+            [5, 41],
+            [8, 229],
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0200", 805],
+            ["0.0400", 551],
+            ["0.0500", 41],
+            ["0.0800", 229],
+            ["0.1500", 1]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6328205128205129,
+      "spread": {
+        "yes": 0.14,
+        "no": 0.6699999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03ESTPEL-EST",
+        "title": "Will Juan Estevez win the Estevez vs Pellegrino : Round Of 32 match?",
+        "yes_ask": 0.53,
+        "yes_bid": 0.04,
+        "no_ask": 0.96,
+        "no_bid": 0.47,
+        "volume": 0,
+        "liquidity": 4280.56,
+        "close_time": "2026-02-17T18:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [2, 806],
+            [4, 551],
+            [5, 41],
+            [8, 229],
+            [15, 1],
+            [47, 2200]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0200", 806],
+            ["0.0400", 551],
+            ["0.0500", 41],
+            ["0.0800", 229],
+            ["0.1500", 1],
+            ["0.4700", 2200]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6365886287625417,
+      "spread": {
+        "yes": 0.17999999999999994,
+        "no": 0.6699999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03SEYNAV-SEY",
+        "title": "Will Thiago Seyboth Wild win the Seyboth Wild vs Navone : Round Of 32 match?",
+        "yes_ask": 0.35,
+        "yes_bid": 0.32,
+        "no_ask": 0.68,
+        "no_bid": 0.65,
+        "volume": 0,
+        "liquidity": 14228.82,
+        "close_time": "2026-02-17T18:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 3541],
+            [6, 3000],
+            [7, 112],
+            [8, 229],
+            [9, 185],
+            [15, 1],
+            [63, 459],
+            [64, 704],
+            [65, 772]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 3541],
+            ["0.0600", 3000],
+            ["0.0700", 112],
+            ["0.0800", 229],
+            ["0.0900", 185],
+            ["0.1500", 1],
+            ["0.6300", 459],
+            ["0.6400", 704],
+            ["0.6500", 772]
+          ],
+          "yes": [
+            [1, 500],
+            [2, 139],
+            [4, 500],
+            [5, 1615],
+            [6, 153],
+            [30, 1829],
+            [31, 1169],
+            [32, 1038]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0200", 139],
+            ["0.0400", 500],
+            ["0.0500", 1615],
+            ["0.0600", 153],
+            ["0.3000", 1829],
+            ["0.3100", 1169],
+            ["0.3200", 1038]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6306620209059233,
+      "spread": {
+        "yes": 0.36,
+        "no": 0.39000000000000007
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03SEYNAV-NAV",
+        "title": "Will Mariano Navone win the Seyboth Wild vs Navone : Round Of 32 match?",
+        "yes_ask": 0.68,
+        "yes_bid": 0.65,
+        "no_ask": 0.35,
+        "no_bid": 0.32,
+        "volume": 0,
+        "liquidity": 10280.83,
+        "close_time": "2026-02-17T18:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 1645],
+            [6, 160],
+            [8, 229],
+            [9, 137],
+            [15, 1],
+            [30, 205],
+            [31, 1170],
+            [32, 999]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 1645],
+            ["0.0600", 160],
+            ["0.0800", 229],
+            ["0.0900", 137],
+            ["0.1500", 1],
+            ["0.3000", 205],
+            ["0.3100", 1170],
+            ["0.3200", 999]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [5, 3117],
+            [6, 146],
+            [61, 1600],
+            [63, 335],
+            [64, 750],
+            [65, 642]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.0500", 3117],
+            ["0.0600", 146],
+            ["0.6100", 1600],
+            ["0.6300", 335],
+            ["0.6400", 750],
+            ["0.6500", 642]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x47c160ef68d32681a7b157f8769d56a39757b8855d007a0b3e76c74eed11bae9",
+        "question": "Will the Democratic Party win the TX-32 House seat?",
+        "yes_price": 0.26,
+        "no_price": 0.74,
+        "liquidity": 958.9514,
+        "volume": 0.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6242130750605327,
+      "spread": {
+        "yes": 0.42000000000000004,
+        "no": 0.39
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3D-26FEB03PHIGSW-GSWDGREEN23",
+        "title": "Draymond Green: Triple Double",
+        "yes_ask": 0.03,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.97,
+        "volume": 168,
+        "liquidity": 4085.26,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276],
+            [2, 3000],
+            [76, 127],
+            [77, 102],
+            [78, 74],
+            [79, 46],
+            [80, 21],
+            [81, 16],
+            [96, 13999],
+            [97, 4231]
+          ],
+          "no_dollars": [
+            ["0.0100", 276],
+            ["0.0200", 3000],
+            ["0.7600", 127],
+            ["0.7700", 102],
+            ["0.7800", 74],
+            ["0.7900", 46],
+            ["0.8000", 21],
+            ["0.8100", 16],
+            ["0.9600", 13999],
+            ["0.9700", 4231]
+          ],
+          "yes": [
+            [1, 99]
+          ],
+          "yes_dollars": [
+            ["0.0100", 99]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xee6c9eee39fa42357e3d7793dd55afd84ba5a82436382ef9d4f89a6a62f8610c",
+        "question": "Will Nebius say \"TripleTen\" or \"Triple Ten\" during earnings call?",
+        "yes_price": 0.535,
+        "no_price": 0.465,
+        "liquidity": 99.5995,
+        "volume": 1498.0,
+        "end_date": "2026-02-19T04:59:00+00:00"
+      },
+      "similarity_score": 0.6090909090909091,
+      "spread": {
+        "yes": 0.505,
+        "no": 0.5249999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03PHIGSW-PHIVEDGECOMBE77",
+        "title": "VJ Edgecombe: Double Double",
+        "yes_ask": 0.12,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.88,
+        "volume": 0,
+        "liquidity": 4519.24,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276],
+            [2, 3000],
+            [87, 4000],
+            [88, 4900]
+          ],
+          "no_dollars": [
+            ["0.0100", 276],
+            ["0.0200", 3000],
+            ["0.8700", 4000],
+            ["0.8800", 4900]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd7bcc8892de53920e83b7935847a6d8b1472cea90c72cb00c9c8e139e7e555ac",
+        "question": "Will Victor Wembanyama record a quadruple double this season?",
+        "yes_price": 0.055,
+        "no_price": 0.945,
+        "liquidity": 2255.453,
+        "volume": 9319.685321,
+        "end_date": "2026-04-12T00:00:00+00:00"
+      },
+      "similarity_score": 0.6077519379844961,
+      "spread": {
+        "yes": 0.065,
+        "no": 0.04500000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03PHIGSW-PHITMAXEY0",
+        "title": "Tyrese Maxey: Double Double",
+        "yes_ask": 0.22,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.78,
+        "volume": 0,
+        "liquidity": 5312.44,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276],
+            [2, 3000],
+            [77, 4000],
+            [78, 4460]
+          ],
+          "no_dollars": [
+            ["0.0100", 276],
+            ["0.0200", 3000],
+            ["0.7700", 4000],
+            ["0.7800", 4460]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd7bcc8892de53920e83b7935847a6d8b1472cea90c72cb00c9c8e139e7e555ac",
+        "question": "Will Victor Wembanyama record a quadruple double this season?",
+        "yes_price": 0.055,
+        "no_price": 0.945,
+        "liquidity": 2255.453,
+        "volume": 9319.685321,
+        "end_date": "2026-04-12T00:00:00+00:00"
+      },
+      "similarity_score": 0.6170542635658915,
+      "spread": {
+        "yes": 0.165,
+        "no": 0.04500000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03PHIGSW-GSWDGREEN23",
+        "title": "Draymond Green: Double Double",
+        "yes_ask": 0.16,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.84,
+        "volume": 0,
+        "liquidity": 4874.52,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276],
+            [2, 3000],
+            [83, 600],
+            [84, 4000],
+            [85, 4000],
+            [86, 237]
+          ],
+          "no_dollars": [
+            ["0.0100", 276],
+            ["0.0200", 3000],
+            ["0.8300", 600],
+            ["0.8400", 4000],
+            ["0.8500", 4000],
+            ["0.8600", 237]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xdbe2f22b6f905331858d5f20a742b9812fcf85976cbe031633f85267ac9193da",
+        "question": "Will Troy Green be the Democratic nominee for Senate in Oklahoma?",
+        "yes_price": 0.455,
+        "no_price": 0.545,
+        "liquidity": 70.58,
+        "volume": 7.386627,
+        "end_date": "2026-06-16T00:00:00+00:00"
+      },
+      "similarity_score": 0.6027173913043478,
+      "spread": {
+        "yes": 0.29500000000000004,
+        "no": 0.44499999999999995
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03PHIGSW-PHIVEDGECOMBE77-2",
+        "title": "VJ Edgecombe: 2+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.99,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 201]
+          ],
+          "yes_dollars": [
+            ["0.0100", 201]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6055851063829787,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03PHIGSW-PHIVEDGECOMBE77-1",
+        "title": "VJ Edgecombe: 1+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.99,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 201]
+          ],
+          "yes_dollars": [
+            ["0.0100", 201]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcf0151110724b9ff28700f3a53c10c31c166fbed378f1f588cdd42f82955fd78",
+        "question": "LNG Esports to win 1 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.5416,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6055851063829787,
+      "spread": {
+        "yes": 0.495,
+        "no": 0.485
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA3PT-26FEB03PHIGSW-PHITMAXEY0-2",
+        "title": "Tyrese Maxey: 2+ threes",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.99,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 201]
+          ],
+          "yes_dollars": [
+            ["0.0100", 201]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa2e547c9de2cbd20d05371890321b6c897e37aeeaafcf3e29ef1b6ff01a1c6d1",
+        "question": "Ultra Prime to win 2 games?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 1.3366,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.614095744680851,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03PHIGSW-PHIVEDGECOMBE77-2",
+        "title": "VJ Edgecombe: 2+ assists",
+        "yes_ask": 0.98,
+        "yes_bid": 0.7,
+        "no_ask": 0.3,
+        "no_bid": 0.02,
+        "volume": 0,
+        "liquidity": 1933.07,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500],
+            [2, 1000]
+          ],
+          "no_dollars": [
+            ["0.0100", 500],
+            ["0.0200", 1000]
+          ],
+          "yes": [
+            [1, 243],
+            [70, 725]
+          ],
+          "yes_dollars": [
+            ["0.0100", 243],
+            ["0.7000", 725]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x0512949ee8a8fa18907457d0c5383e3a02f9eacce2f6db4603ac9a54a7f7c8bd",
+        "question": "LNG Esports to win 2 games?",
+        "yes_price": 0.495,
+        "no_price": 0.505,
+        "liquidity": 1.7467,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6041666666666667,
+      "spread": {
+        "yes": 0.485,
+        "no": 0.20500000000000002
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03PHIGSW-PHITMAXEY0-6",
+        "title": "Tyrese Maxey: 6+ assists",
+        "yes_ask": 0.95,
+        "yes_bid": 0.45,
+        "no_ask": 0.55,
+        "no_bid": 0.05,
+        "volume": 0,
+        "liquidity": 1355.63,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500],
+            [2, 251],
+            [5, 163]
+          ],
+          "no_dollars": [
+            ["0.0100", 500],
+            ["0.0200", 251],
+            ["0.0500", 163]
+          ],
+          "yes": [
+            [45, 836]
+          ],
+          "yes_dollars": [
+            ["0.4500", 836]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x652293940a98a7ec9b1d2b23fb9e8399728d1a461dce61523fa2fcce8d844e21",
+        "question": "GTA 6 launch postponed again?",
+        "yes_price": 0.42,
+        "no_price": 0.58,
+        "liquidity": 5512.4542,
+        "volume": 75107.240314,
+        "end_date": "2026-11-19T00:00:00+00:00"
+      },
+      "similarity_score": 0.6014999999999999,
+      "spread": {
+        "yes": 0.53,
+        "no": 0.029999999999999916
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03PHIGSW-GSWDGREEN23-2",
+        "title": "Draymond Green: 2+ assists",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa2e547c9de2cbd20d05371890321b6c897e37aeeaafcf3e29ef1b6ff01a1c6d1",
+        "question": "Ultra Prime to win 2 games?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 1.3366,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6255,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAREB-26FEB03PHIGSW-GSWDGREEN23-10",
+        "title": "Draymond Green: 10+ rebounds",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 693.0,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 200]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x1ba8c5b414501846fafc1639481a839d57bc3bbb62471400e86224e93c2281f5",
+        "question": "Will the Democratic Party win the PA-10 House seat?",
+        "yes_price": 0.54,
+        "no_price": 0.46,
+        "liquidity": 328.3162,
+        "volume": 1.063816,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6036842105263158,
+      "spread": {
+        "yes": 0.44999999999999996,
+        "no": 0.53
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03PHIGSW-PHITMAXEY0-30",
+        "title": "Tyrese Maxey: 30+ points",
+        "yes_ask": 0.56,
+        "yes_bid": 0.42,
+        "no_ask": 0.58,
+        "no_bid": 0.44,
+        "volume": 0,
+        "liquidity": 981.22,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500],
+            [2, 269],
+            [44, 90]
+          ],
+          "no_dollars": [
+            ["0.0100", 500],
+            ["0.0200", 269],
+            ["0.4400", 90]
+          ],
+          "yes": [
+            [40, 200],
+            [42, 90]
+          ],
+          "yes_dollars": [
+            ["0.4000", 200],
+            ["0.4200", 90]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x76571df48d488671ae04d6aa0610c11ebc51018cefd850ea8a9d523c150745cc",
+        "question": "Will Trump be impeached by June 30?",
+        "yes_price": 0.065,
+        "no_price": 0.935,
+        "liquidity": 12761.0208,
+        "volume": 74335.51833,
+        "end_date": "2026-06-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6214285714285714,
+      "spread": {
+        "yes": 0.49500000000000005,
+        "no": 0.3550000000000001
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03PHIGSW-GSWDGREEN23-15",
+        "title": "Draymond Green: 15+ points",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 544.5,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 50]
+          ],
+          "yes_dollars": [
+            ["0.0100", 50]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd1f23e2bc9c61979e1c9f53bd0b76de8ef9cf5bcbc92ecfbccfbf67bfd3c8801",
+        "question": "Will the Democratic Party win the TX-15 House seat?",
+        "yes_price": 0.33,
+        "no_price": 0.67,
+        "liquidity": 582.9619,
+        "volume": 114.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6002702702702702,
+      "spread": {
+        "yes": 0.6599999999999999,
+        "no": 0.31999999999999995
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03PHIGSW-GSWDGREEN23-10",
+        "title": "Draymond Green: 10+ points",
+        "yes_ask": 0.59,
+        "yes_bid": 0.45,
+        "no_ask": 0.55,
+        "no_bid": 0.41,
+        "volume": 0,
+        "liquidity": 978.82,
+        "close_time": "2026-02-18T03:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500],
+            [2, 275],
+            [41, 88]
+          ],
+          "no_dollars": [
+            ["0.0100", 500],
+            ["0.0200", 275],
+            ["0.4100", 88]
+          ],
+          "yes": [
+            [43, 200],
+            [45, 88]
+          ],
+          "yes_dollars": [
+            ["0.4300", 200],
+            ["0.4500", 88]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x1ba8c5b414501846fafc1639481a839d57bc3bbb62471400e86224e93c2281f5",
+        "question": "Will the Democratic Party win the PA-10 House seat?",
+        "yes_price": 0.54,
+        "no_price": 0.46,
+        "liquidity": 328.3162,
+        "volume": 1.063816,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6002702702702702,
+      "spread": {
+        "yes": 0.04999999999999993,
+        "no": 0.09000000000000002
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBA2D-26FEB03ATLMIA-MIABADEBAYO13",
+        "title": "Bam Adebayo: Double Double",
+        "yes_ask": 0.62,
+        "yes_bid": 0.52,
+        "no_ask": 0.48,
+        "no_bid": 0.38,
+        "volume": 0,
+        "liquidity": 8790.36,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 276],
+            [2, 3000],
+            [36, 76],
+            [37, 4000],
+            [38, 4000]
+          ],
+          "no_dollars": [
+            ["0.0100", 276],
+            ["0.0200", 3000],
+            ["0.3600", 76],
+            ["0.3700", 4000],
+            ["0.3800", 4000]
+          ],
+          "yes": [
+            [1, 200],
+            [2, 300],
+            [52, 76]
+          ],
+          "yes_dollars": [
+            ["0.0100", 200],
+            ["0.0200", 300],
+            ["0.5200", 76]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd7bcc8892de53920e83b7935847a6d8b1472cea90c72cb00c9c8e139e7e555ac",
+        "question": "Will Victor Wembanyama record a quadruple double this season?",
+        "yes_price": 0.055,
+        "no_price": 0.945,
+        "liquidity": 2255.453,
+        "volume": 9319.685321,
+        "end_date": "2026-04-12T00:00:00+00:00"
+      },
+      "similarity_score": 0.6086274509803922,
+      "spread": {
+        "yes": 0.565,
+        "no": 0.46499999999999997
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-MIABADEBAYO13-2",
+        "title": "Bam Adebayo: 2+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa2e547c9de2cbd20d05371890321b6c897e37aeeaafcf3e29ef1b6ff01a1c6d1",
+        "question": "Ultra Prime to win 2 games?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 1.3366,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6070652173913043,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-MIABADEBAYO13-1",
+        "title": "Bam Adebayo: 1+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xcc687dd4dc47ccabe03fe2c403c6b8556cf49e40047a1ea44b24c3b7f26a0dce",
+        "question": "Ultra Prime to win 1 games?",
+        "yes_price": 0.505,
+        "no_price": 0.495,
+        "liquidity": 1.3367,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.6070652173913043,
+      "spread": {
+        "yes": 0.485,
+        "no": 0.495
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-ATLNALEXANDERWALKER7-2",
+        "title": "Nickeil Alexander-Walker: 2+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd52a476c0b4778f631adb29fa33a4baa365b39d3da875fb52c82a4d3470b071e",
+        "question": "Will Valve remove Dust 2 from the Map Pool?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 67.4398,
+        "volume": 0.0,
+        "end_date": null
+      },
+      "similarity_score": 0.6046666666666667,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-ATLNALEXANDERWALKER7-1",
+        "title": "Nickeil Alexander-Walker: 1+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xc47b3d6d12f44df8206e5ee2c117b5184898e8d40a3c28a61d6d99398fc34948",
+        "question": "Will FalleN retire by June 1? ",
+        "yes_price": 0.125,
+        "no_price": 0.875,
+        "liquidity": 231.5453,
+        "volume": 236.540308,
+        "end_date": "2026-06-01T00:00:00+00:00"
+      },
+      "similarity_score": 0.6227459016393442,
+      "spread": {
+        "yes": 0.865,
+        "no": 0.11499999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-ATLJJOHNSON1-2",
+        "title": "Jalen Johnson: 2+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd52a476c0b4778f631adb29fa33a4baa365b39d3da875fb52c82a4d3470b071e",
+        "question": "Will Valve remove Dust 2 from the Map Pool?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 67.4398,
+        "volume": 0.0,
+        "end_date": null
+      },
+      "similarity_score": 0.6145833333333333,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-ATLJJOHNSON1-1",
+        "title": "Jalen Johnson: 1+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xc47b3d6d12f44df8206e5ee2c117b5184898e8d40a3c28a61d6d99398fc34948",
+        "question": "Will FalleN retire by June 1? ",
+        "yes_price": 0.125,
+        "no_price": 0.875,
+        "liquidity": 231.5453,
+        "volume": 236.540308,
+        "end_date": "2026-06-01T00:00:00+00:00"
+      },
+      "similarity_score": 0.6148571428571428,
+      "spread": {
+        "yes": 0.865,
+        "no": 0.11499999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBASTL-26FEB03ATLMIA-ATLDDANIELS5-2",
+        "title": "Dyson Daniels: 2+ steals",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xd52a476c0b4778f631adb29fa33a4baa365b39d3da875fb52c82a4d3470b071e",
+        "question": "Will Valve remove Dust 2 from the Map Pool?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 67.4398,
+        "volume": 0.0,
+        "end_date": null
+      },
+      "similarity_score": 0.6020833333333333,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAAST-26FEB03ATLMIA-MIABADEBAYO13-2",
+        "title": "Bam Adebayo: 2+ assists",
+        "yes_ask": 0.99,
+        "yes_bid": 0.01,
+        "no_ask": 0.99,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.99,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": [
+            [1, 1]
+          ],
+          "yes_dollars": [
+            ["0.0100", 1]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa2e547c9de2cbd20d05371890321b6c897e37aeeaafcf3e29ef1b6ff01a1c6d1",
+        "question": "Ultra Prime to win 2 games?",
+        "yes_price": 0.5,
+        "no_price": 0.5,
+        "liquidity": 1.3366,
+        "volume": 0.0,
+        "end_date": "2026-01-16T15:00:00+00:00"
+      },
+      "similarity_score": 0.614095744680851,
+      "spread": {
+        "yes": 0.49,
+        "no": 0.49
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAREB-26FEB03ATLMIA-MIABADEBAYO13-16",
+        "title": "Bam Adebayo: 16+ rebounds",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x5bbb10106986873576218b5a3a984669193232a734c7a8b303c8da8419960eab",
+        "question": "Will Qaraba\u011f advance to the round of 16?",
+        "yes_price": 0.115,
+        "no_price": 0.885,
+        "liquidity": 2757.0816,
+        "volume": 166.944621,
+        "end_date": "2025-12-31T00:00:00+00:00"
+      },
+      "similarity_score": 0.6331797235023042,
+      "spread": {
+        "yes": 0.875,
+        "no": 0.11499999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAREB-26FEB03ATLMIA-MIABADEBAYO13-10",
+        "title": "Bam Adebayo: 10+ rebounds",
+        "yes_ask": 0.99,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.01,
+        "volume": 0,
+        "liquidity": 495.0,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 500]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa33cf18dc8a3f0f8550fcb3f68a7b4272f40709419029ac6e589d82f30bb3273",
+        "question": "Will the Republican Party win the PA-10 House seat?",
+        "yes_price": 0.36,
+        "no_price": 0.64,
+        "liquidity": 256.6352,
+        "volume": 0.0,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6012328767123287,
+      "spread": {
+        "yes": 0.63,
+        "no": 0.36
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXNBAPTS-26FEB03ATLMIA-MIABADEBAYO13-30",
+        "title": "Bam Adebayo: 30+ points",
+        "yes_ask": 0.17,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.83,
+        "volume": 0,
+        "liquidity": 4135.0,
+        "close_time": "2026-02-18T00:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 500],
+            [2, 3000],
+            [82, 2000],
+            [83, 2000]
+          ],
+          "no_dollars": [
+            ["0.0100", 500],
+            ["0.0200", 3000],
+            ["0.8200", 2000],
+            ["0.8300", 2000]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x45dedd76a6bc9d46d9960910db1e2056d6096854d76254edd8950dc3edf64a0e",
+        "question": "Amouranth divorced by June 30? ",
+        "yes_price": 0.11,
+        "no_price": 0.89,
+        "liquidity": 2868.4481,
+        "volume": 7970.05254,
+        "end_date": "2026-06-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6228571428571428,
+      "spread": {
+        "yes": 0.06000000000000001,
+        "no": 0.10999999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03MADKHE-MAD",
+        "title": "Will Mariusz Adamus win the Mariusz Adamus vs Krzysztof Hetnar Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:00:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xe835154859611ad7d0ddc48f6a0ce1f7b7349bbbc95253921a7d3fe7ae0db410",
+        "question": "Will Kent Benham win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.0515,
+        "no_price": 0.9485,
+        "liquidity": 2722.38993,
+        "volume": 222.5,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6128691983122363,
+      "spread": {
+        "yes": 0.7985,
+        "no": 0.05149999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03MADKHE-KHE",
+        "title": "Will Krzysztof Hetnar win the Mariusz Adamus vs Krzysztof Hetnar Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T07:00:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xe835154859611ad7d0ddc48f6a0ce1f7b7349bbbc95253921a7d3fe7ae0db410",
+        "question": "Will Kent Benham win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.0515,
+        "no_price": 0.9485,
+        "liquidity": 2722.38993,
+        "volume": 222.5,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6166666666666667,
+      "spread": {
+        "yes": 0.7985,
+        "no": 0.05149999999999999
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03KADBMA-KAD",
+        "title": "Will Kacper Adamus win the Kacper Adamus vs Boguslaw Madej Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T06:55:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x12f09d48c416763db1bbd0dfd7e29e7e459a8759633c09e7fd1fe802255423bc",
+        "question": "Will Heather McPherson win the Canadian NDP Leadership election?",
+        "yes_price": 0.085,
+        "no_price": 0.915,
+        "liquidity": 8559.8658,
+        "volume": 7342.066396,
+        "end_date": "2026-03-29T00:00:00+00:00"
+      },
+      "similarity_score": 0.6139880952380952,
+      "spread": {
+        "yes": 0.765,
+        "no": 0.08499999999999996
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03KADBMA-BMA",
+        "title": "Will Boguslaw Madej win the Kacper Adamus vs Boguslaw Madej Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T06:55:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xb6926e5dcb187472525275c378da4696bb10a9111f014e17e462a98b5394a60d",
+        "question": "Will Bianca Mugyenyi win the Canadian NDP Leadership election?",
+        "yes_price": 0.0015,
+        "no_price": 0.9985,
+        "liquidity": 4464.17964,
+        "volume": 3689.391016,
+        "end_date": "2026-03-29T00:00:00+00:00"
+      },
+      "similarity_score": 0.6119006849315068,
+      "spread": {
+        "yes": 0.8485,
+        "no": 0.0014999999999999458
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06MVKTSW-2-TSW",
+        "title": "Will Team Secret Whales win map 2 in the MVK Esports vs. Team Secret Whales match?",
+        "yes_ask": 0.66,
+        "yes_bid": 0.62,
+        "no_ask": 0.38,
+        "no_bid": 0.34,
+        "volume": 0,
+        "liquidity": 2603.46,
+        "close_time": "2026-02-20T06:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100],
+            [4, 99],
+            [32, 500],
+            [34, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 99],
+            ["0.3200", 500],
+            ["0.3400", 500]
+          ],
+          "yes": [
+            [1, 576],
+            [2, 33],
+            [3, 100],
+            [4, 85],
+            [60, 500],
+            [62, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0200", 33],
+            ["0.0300", 100],
+            ["0.0400", 85],
+            ["0.6000", 500],
+            ["0.6200", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x6605637c6f0ad924cc461ec00d452f3856a3d188a3343933aea52ec09c539331",
+        "question": "Valorant: Team RA'AD vs Vibranium Esports - Map 2 Winner",
+        "yes_price": 0.0,
+        "no_price": 0.0,
+        "liquidity": 1.9158,
+        "volume": 0.0,
+        "end_date": "2026-01-18T22:30:00+00:00"
+      },
+      "similarity_score": 0.6842105263157894,
+      "spread": {
+        "yes": 0.66,
+        "no": 0.38
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06MVKTSW-2-MVK",
+        "title": "Will MVK Esports win map 2 in the MVK Esports vs. Team Secret Whales match?",
+        "yes_ask": 0.38,
+        "yes_bid": 0.34,
+        "no_ask": 0.66,
+        "no_bid": 0.62,
+        "volume": 0,
+        "liquidity": 2586.48,
+        "close_time": "2026-02-20T06:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100],
+            [4, 102],
+            [60, 500],
+            [62, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 102],
+            ["0.6000", 500],
+            ["0.6200", 500]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100],
+            [4, 98],
+            [32, 500],
+            [34, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 98],
+            ["0.3200", 500],
+            ["0.3400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x6605637c6f0ad924cc461ec00d452f3856a3d188a3343933aea52ec09c539331",
+        "question": "Valorant: Team RA'AD vs Vibranium Esports - Map 2 Winner",
+        "yes_price": 0.0,
+        "no_price": 0.0,
+        "liquidity": 1.9158,
+        "volume": 0.0,
+        "end_date": "2026-01-18T22:30:00+00:00"
+      },
+      "similarity_score": 0.6666666666666667,
+      "spread": {
+        "yes": 0.38,
+        "no": 0.66
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06MVKTSW-1-TSW",
+        "title": "Will Team Secret Whales win map 1 in the MVK Esports vs. Team Secret Whales match?",
+        "yes_ask": 0.66,
+        "yes_bid": 0.62,
+        "no_ask": 0.38,
+        "no_bid": 0.34,
+        "volume": 0,
+        "liquidity": 2591.28,
+        "close_time": "2026-02-20T06:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100],
+            [4, 94],
+            [32, 500],
+            [34, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 94],
+            ["0.3200", 500],
+            ["0.3400", 500]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100],
+            [4, 111],
+            [60, 500],
+            [62, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 111],
+            ["0.6000", 500],
+            ["0.6200", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xf50a8fd3bd2c670b0985051c38ba6fb02574f3ba2990255860325aa4da18d86c",
+        "question": "Valorant: Team RA'AD vs Vibranium Esports - Map 1 Winner",
+        "yes_price": 0.0,
+        "no_price": 0.0,
+        "liquidity": 3.358,
+        "volume": 10.18,
+        "end_date": "2026-01-18T22:30:00+00:00"
+      },
+      "similarity_score": 0.6842105263157894,
+      "spread": {
+        "yes": 0.66,
+        "no": 0.38
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXLOLMAP-26FEB06MVKTSW-1-MVK",
+        "title": "Will MVK Esports win map 1 in the MVK Esports vs. Team Secret Whales match?",
+        "yes_ask": 0.38,
+        "yes_bid": 0.34,
+        "no_ask": 0.66,
+        "no_bid": 0.62,
+        "volume": 0,
+        "liquidity": 2597.04,
+        "close_time": "2026-02-20T06:00:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [3, 100],
+            [4, 108],
+            [60, 500],
+            [62, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 108],
+            ["0.6000", 500],
+            ["0.6200", 500]
+          ],
+          "yes": [
+            [1, 576],
+            [3, 100],
+            [4, 103],
+            [32, 500],
+            [34, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 576],
+            ["0.0300", 100],
+            ["0.0400", 103],
+            ["0.3200", 500],
+            ["0.3400", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xf50a8fd3bd2c670b0985051c38ba6fb02574f3ba2990255860325aa4da18d86c",
+        "question": "Valorant: Team RA'AD vs Vibranium Esports - Map 1 Winner",
+        "yes_price": 0.0,
+        "no_price": 0.0,
+        "liquidity": 3.358,
+        "volume": 10.18,
+        "end_date": "2026-01-18T22:30:00+00:00"
+      },
+      "similarity_score": 0.6666666666666667,
+      "spread": {
+        "yes": 0.38,
+        "no": 0.66
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03VANCAS-VAN",
+        "title": "Will Quinn Vandecasteele win the Vandecasteele vs Cassone : Round Of 32 match?",
+        "yes_ask": 0.44,
+        "yes_bid": 0.3,
+        "no_ask": 0.7,
+        "no_bid": 0.56,
+        "volume": 0,
+        "liquidity": 6508.48,
+        "close_time": "2026-02-17T17:40:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 3041],
+            [8, 229],
+            [15, 1],
+            [56, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 3041],
+            ["0.0800", 229],
+            ["0.1500", 1],
+            ["0.5600", 500]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [5, 804],
+            [30, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.0500", 804],
+            ["0.3000", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6325538461538462,
+      "spread": {
+        "yes": 0.26999999999999996,
+        "no": 0.41
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03VANCAS-CAS",
+        "title": "Will Murphy Cassone win the Vandecasteele vs Cassone : Round Of 32 match?",
+        "yes_ask": 0.76,
+        "yes_bid": 0.56,
+        "no_ask": 0.44,
+        "no_bid": 0.24,
+        "volume": 0,
+        "liquidity": 6547.98,
+        "close_time": "2026-02-17T17:40:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 855],
+            [8, 229],
+            [15, 1],
+            [24, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 855],
+            ["0.0800", 229],
+            ["0.1500", 1],
+            ["0.2400", 500]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [5, 3000],
+            [56, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.0500", 3000],
+            ["0.5600", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6294871794871795,
+      "spread": {
+        "yes": 0.050000000000000044,
+        "no": 0.15000000000000002
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03LORMRU-MRU",
+        "title": "Will Maksymilian Rus win the Lukasz Oracz vs Maksymilian Rus Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T06:30:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xfa7a559ac626ee079bd1a58b78a9c32fc9c1d3129e72f7f28b7209b2368a54c1",
+        "question": "Will Mike Rogers win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.83,
+        "no_price": 0.17,
+        "liquidity": 2413.234,
+        "volume": 324.245051,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6166666666666667,
+      "spread": {
+        "yes": 0.020000000000000018,
+        "no": 0.83
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03LORMRU-LOR",
+        "title": "Will Lukasz Oracz win the Lukasz Oracz vs Maksymilian Rus Table Tennis Match Winner?",
+        "yes_ask": 1.0,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.0,
+        "volume": 1,
+        "liquidity": 0.0,
+        "close_time": "2026-02-17T06:30:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x51f870791b837d4222670ee4a17605ae23a88586a5ce2fa12809eba8db4e93fe",
+        "question": "Will Andrew Kamal win the Republican Primary for U.S. Senate in Michigan?",
+        "yes_price": 0.054,
+        "no_price": 0.946,
+        "liquidity": 1750.27065,
+        "volume": 87.5,
+        "end_date": "2026-08-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6127705627705629,
+      "spread": {
+        "yes": 0.946,
+        "no": 0.05400000000000005
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03SHEPOL-SHE",
+        "title": "Will Joshua Sheehy win the Sheehy vs Poling : Round Of 32 match?",
+        "yes_ask": 0.58,
+        "yes_bid": 0.35,
+        "no_ask": 0.65,
+        "no_bid": 0.42,
+        "volume": 0,
+        "liquidity": 7327.73,
+        "close_time": "2026-02-17T17:20:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 3041],
+            [8, 229],
+            [15, 1],
+            [42, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 3041],
+            ["0.0800", 229],
+            ["0.1500", 1],
+            ["0.4200", 500]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [5, 1619],
+            [35, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.0500", 1619],
+            ["0.3500", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6326403326403327,
+      "spread": {
+        "yes": 0.13,
+        "no": 0.36000000000000004
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXATPCHALLENGERMATCH-26FEB03SHEPOL-POL",
+        "title": "Will Karl Poling win the Sheehy vs Poling : Round Of 32 match?",
+        "yes_ask": 0.65,
+        "yes_bid": 0.42,
+        "no_ask": 0.58,
+        "no_bid": 0.35,
+        "volume": 0,
+        "liquidity": 7318.23,
+        "close_time": "2026-02-17T17:20:00+00:00",
+        "orderbook": {
+          "no": [
+            [1, 576],
+            [4, 551],
+            [5, 1650],
+            [8, 229],
+            [15, 1],
+            [35, 500]
+          ],
+          "no_dollars": [
+            ["0.0100", 576],
+            ["0.0400", 551],
+            ["0.0500", 1650],
+            ["0.0800", 229],
+            ["0.1500", 1],
+            ["0.3500", 500]
+          ],
+          "yes": [
+            [1, 500],
+            [4, 500],
+            [5, 3000],
+            [42, 500]
+          ],
+          "yes_dollars": [
+            ["0.0100", 500],
+            ["0.0400", 500],
+            ["0.0500", 3000],
+            ["0.4200", 500]
+          ]
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x17d9797821f1a32321564af18ce9bb98ba79f269d6973c9af4c092a518a916ff",
+        "question": "Will the Republican Party win the TX-32 House seat?",
+        "yes_price": 0.71,
+        "no_price": 0.29,
+        "liquidity": 840.2906,
+        "volume": 1.04165,
+        "end_date": "2026-11-04T00:00:00+00:00"
+      },
+      "similarity_score": 0.6268877911079747,
+      "spread": {
+        "yes": 0.05999999999999994,
+        "no": 0.29
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03SSPKWL-SSP",
+        "title": "Will Szymon Sporek win the Szymon Sporek vs Krzysztof Wloczko Table Tennis Match Winner?",
+        "yes_ask": 1.0,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.0,
+        "volume": 1,
+        "liquidity": 0.0,
+        "close_time": "2026-02-17T06:20:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0xa1500fcd0317e7a2e06146f899eef289589defabe741c1e9115df9abb9b5753a",
+        "question": "Will Taylor Decker win the NFL Protector of the Year? ",
+        "yes_price": 0.003,
+        "no_price": 0.997,
+        "liquidity": 1126.57099,
+        "volume": 1782.2315,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6120863309352518,
+      "spread": {
+        "yes": 0.997,
+        "no": 0.0030000000000000027
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03SSPKWL-KWL",
+        "title": "Will Krzysztof Wloczko win the Szymon Sporek vs Krzysztof Wloczko Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T06:20:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x19ad2d16b6fc580470ebe911c17c388f8edb346789c6586d2c00355592daa0fe",
+        "question": "Will Tristan Wirfs win the NFL Protector of the Year? ",
+        "yes_price": 0.228,
+        "no_price": 0.772,
+        "liquidity": 161.55316,
+        "volume": 1219.578203,
+        "end_date": "2026-02-09T12:00:00+00:00"
+      },
+      "similarity_score": 0.6095104895104895,
+      "spread": {
+        "yes": 0.622,
+        "no": 0.22799999999999998
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03ALIMMI-MMI",
+        "title": "Will Michal Minda win the Aleksander Lilien vs Michal Minda Table Tennis Match Winner?",
+        "yes_ask": 1.0,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.0,
+        "volume": 1,
+        "liquidity": 0.0,
+        "close_time": "2026-02-17T06:15:00+00:00",
+        "orderbook": {
+          "no": null,
+          "no_dollars": null,
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x7f80a3bd274ff36b37bc6d389ad9f5ad24eeea8ba4767719bd09815cd8a15fe0",
+        "question": "Will the Montreal Canadiens win the Atlantic Division?",
+        "yes_price": 0.037,
+        "no_price": 0.963,
+        "liquidity": 935.07791,
+        "volume": 31455.160355,
+        "end_date": "2026-04-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6141821946169772,
+      "spread": {
+        "yes": 0.963,
+        "no": 0.03700000000000003
+      }
+    },
+    {
+      "kalshi": {
+        "ticker": "KXTABLETENNIS-26FEB03ALIMMI-ALI",
+        "title": "Will Aleksander Lilien win the Aleksander Lilien vs Michal Minda Table Tennis Match Winner?",
+        "yes_ask": 0.85,
+        "yes_bid": 0.0,
+        "no_ask": 1.0,
+        "no_bid": 0.15,
+        "volume": 0,
+        "liquidity": 0.85,
+        "close_time": "2026-02-17T06:15:00+00:00",
+        "orderbook": {
+          "no": [
+            [15, 1]
+          ],
+          "no_dollars": [
+            ["0.1500", 1]
+          ],
+          "yes": null,
+          "yes_dollars": null
+        }
+      },
+      "polymarket": {
+        "condition_id": "0x7f80a3bd274ff36b37bc6d389ad9f5ad24eeea8ba4767719bd09815cd8a15fe0",
+        "question": "Will the Montreal Canadiens win the Atlantic Division?",
+        "yes_price": 0.037,
+        "no_price": 0.963,
+        "liquidity": 935.07791,
+        "volume": 31455.160355,
+        "end_date": "2026-04-30T00:00:00+00:00"
+      },
+      "similarity_score": 0.6165334665334665,
+      "spread": {
+        "yes": 0.813,
+        "no": 0.03700000000000003
+      }
+    }
+  ]
+}
